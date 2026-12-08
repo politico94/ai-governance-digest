@@ -57,6 +57,23 @@
         "item_hash": "3b8166e6817c696bf09bb28c16ddbdda"
       },
       {
+        "title": "NewsUNESCO advances data governance for responsible AI and digital public infrastructure in Latin America and the Caribbean3 December 2026",
+        "url": "https://www.unesco.org/en/artificial-intelligence",
+        "source_name": "UNESCO - AI Ethics",
+        "source_category": "international_orgs",
+        "published": null,
+        "snippet": "NewsUNESCO advances data governance for responsible AI and digital public infrastructure in Latin America and the Caribbean3 December 2026",
+        "relevance_score": 7.5,
+        "keywords_matched": [
+          "responsible AI",
+          "AI",
+          "governance",
+          "UNESCO"
+        ],
+        "digest_section": "multilateral",
+        "item_hash": "d2c2e08967928920a4e821465c2ef44a"
+      },
+      {
         "title": "Secretary-General's Statement at the UK AI Safety Summit",
         "url": "https://www.un.org/sg/en/content/sg/statement/2023-11-02/secretary-generals-statement-the-uk-ai-safety-summit",
         "source_name": "UN Secretary-General - AI Advisory Body",
@@ -72,22 +89,6 @@
         ],
         "digest_section": "multilateral",
         "item_hash": "ab25a916a3b67c2cc8abeb0529f81a44"
-      },
-      {
-        "title": "AI Policy ToolkitMap your AI policy landscape, identify priorities and explore policy examples",
-        "url": "https://oecd.ai/en/ai-toolkit/get-started",
-        "source_name": "OECD AI Policy Observatory",
-        "source_category": "international_orgs",
-        "published": null,
-        "snippet": "AI Policy ToolkitMap your AI policy landscape, identify priorities and explore policy examples",
-        "relevance_score": 5.5,
-        "keywords_matched": [
-          "AI policy",
-          "AI",
-          "policy"
-        ],
-        "digest_section": "multilateral",
-        "item_hash": "39a944d79eb6e3e59fa5fc9822153006"
       }
     ],
     "regulation": [
@@ -194,12 +195,12 @@
         "item_hash": "27a90222d7313109b061aab964e33f2a"
       },
       {
-        "title": "The AI Ethics BriefThe AI Ethics Brief #204: Surveillance Pricing Reaches ParliamentNovember 24, 2026Introducing the State of AI Ethics Report, Volume 8 (2026)Read MoreAI Policy CornerInsights & Persp",
+        "title": "The AI Ethics BriefThe AI Ethics Brief #205: Where We Actually Stand on AIDecember 8, 2026Introducing the State of AI Ethics Report, Volume 8 (2026)Read MoreAI Policy CornerInsights & PerspectivesAI P",
         "url": "https://montrealethics.ai/",
         "source_name": "Montreal AI Ethics Institute",
         "source_category": "canada_ai",
         "published": null,
-        "snippet": "The AI Ethics BriefThe AI Ethics Brief #204: Surveillance Pricing Reaches ParliamentNovember 24, 2026Introducing the State of AI Ethics Report, Volume 8 (2026)Read MoreAI Policy CornerInsights & Persp",
+        "snippet": "The AI Ethics BriefThe AI Ethics Brief #205: Where We Actually Stand on AIDecember 8, 2026Introducing the State of AI Ethics Report, Volume 8 (2026)Read MoreAI Policy CornerInsights & PerspectivesAI P",
         "relevance_score": 9.0,
         "keywords_matched": [
           "AI policy",
@@ -209,7 +210,7 @@
           "ethics"
         ],
         "digest_section": "canada",
-        "item_hash": "a96d36041e3f2f154fef294ac04e1a3f"
+        "item_hash": "c812362c07ebb0fca7646d81813351bf"
       },
       {
         "title": "Mapping the Responsible AI Profession, A Field in Formation (techUK)April 28, 2025\ud83d\udd2c Report Summary by \u270d\ufe0f Tess Buckley Tess is Programme Manager, Digital Ethics and AI Safety at techUK and holds a Mast",
