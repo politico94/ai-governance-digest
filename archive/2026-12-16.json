@@ -266,6 +266,21 @@
     ],
     "bangladesh": [
       {
+        "title": "PublicationReport on digital transformation in higher education in South Asia",
+        "url": "https://www.unesco.org/en/fieldoffice/dhaka",
+        "source_name": "UNESCO Dhaka Office",
+        "source_category": "bangladesh_ai",
+        "published": null,
+        "snippet": "PublicationReport on digital transformation in higher education in South Asia",
+        "relevance_score": 3.0,
+        "keywords_matched": [
+          "digital",
+          "education"
+        ],
+        "digest_section": "bangladesh",
+        "item_hash": "43965329b1d3cdc3ae28132357bb5dda"
+      },
+      {
         "title": "Governance and Politics",
         "url": "https://bigd.bracu.ac.bd/topics/governance-and-politics/",
         "source_name": "BRAC Institute of Governance & Development",
@@ -320,20 +335,6 @@
         ],
         "digest_section": "bangladesh",
         "item_hash": "a11f2c39e281a78f1056a0d1b071e369"
-      },
-      {
-        "title": "Governance",
-        "url": "https://www.thedailystar.net/news/governance",
-        "source_name": "Daily Star - Tech & Digital",
-        "source_category": "bangladesh_ai",
-        "published": null,
-        "snippet": "Governance",
-        "relevance_score": 2.5,
-        "keywords_matched": [
-          "governance"
-        ],
-        "digest_section": "bangladesh",
-        "item_hash": "04b9e2589563658da25b2c6878c2deb0"
       }
     ],
     "safety": [
